@@ -28,6 +28,9 @@ params:
     - name: github
       title: Github
       url: "https://github.com/zaid"
+    - name: sourcehut
+      title: SourceHut
+      url: "https://sr.ht/~zaid/"
     - name: linkedin
       title: LinkedIn
       url: "https://www.linkedin.com/in/zaidaljarrah/"
