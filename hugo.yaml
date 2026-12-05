@@ -12,6 +12,7 @@ menu:
 params:
   author: Zaid Al-Jarrah
   defaultTheme: auto
+  description: The personal blog of Zaid Al-Jarrah, a software developer, amateur woodworker, woodcarver, and photographer.
   ShowCodeCopyButtons: true
   showReadingTime: true
   ShowRssButtonInSectionTermList: true
