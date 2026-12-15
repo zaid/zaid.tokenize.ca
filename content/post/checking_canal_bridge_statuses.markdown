@@ -21,3 +21,15 @@ hear the statuses instead of having to check on an application / clicking one bu
 
 Enter [TrollWatch](https://github.com/zaid/troll_watch). It acts as a middleman by scraping and caching data from the official bridge status page.
 This exposes a simple API that any JSON-friendly tool, such as Apple Shortcuts, can easily query.
+
+A sample response from the API endpoint looks like this:
+
+{{< highlight json "linenos=inline">}}
+{
+  "Carlton St. (Bridge 3A)": "Available",
+  "Glendale Ave. (Bridge 5)": "Available",
+  "Highway 20 (Bridge 11)": "Available",
+  "Lakeshore Rd (Bridge 1)": "Unavailable (raised since 10:04)",
+  "Queenston St. (Bridge 4)": "Available"
+}
+{{< / highlight >}}
