@@ -21,6 +21,10 @@ params:
   ShowToc: true
   ShowPostNavLinks: true
 
+  cld:
+    url: "https://res.cloudinary.com/iaa2oxax/image/upload/"
+    transform: "w_auto,g_auto"
+
   homeInfoParams:
     Title: "Hello there :wave:"
     Content: "This is my personal blog where I share my thoughts about technology, photography, woodworking and more."
